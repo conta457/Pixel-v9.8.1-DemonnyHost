@@ -1,0 +1,60 @@
+{
+  "outbound": {
+    "perChatPerMinute": 18,
+    "globalPerMinute": 120,
+    "bulkJitterMinMs": 2500,
+    "bulkJitterMaxMs": 5500
+  },
+  "commands": {
+    "defaultCooldownMs": 700,
+    "heavyCooldownMs": 5000,
+    "ownerBypass": true
+  },
+  "add": {
+    "maxPerCommand": 3,
+    "groupCooldownMinutes": 30,
+    "dailyPerGroup": 8
+  },
+  "reviver": {
+    "maxMentions": 20,
+    "cooldownHours": 6
+  },
+  "antiPorn": {
+    "enabledByDefault": false,
+    "deleteDetected": true,
+    "warnUser": true,
+    "localHeuristics": true,
+    "skinRatioBlockThreshold": 0.78,
+    "skinRatioReviewThreshold": 0.58,
+    "aiReview": false,
+    "visionModel": "",
+    "maxMediaMB": 12
+  },
+  "pluginUpload": {
+    "privateOnly": true,
+    "maxFileKB": 256,
+    "allowExtensions": [
+      ".js",
+      ".mjs"
+    ],
+    "quarantineOnFailure": true
+  },
+  "reconnect": {
+    "maxDelayMs": 60000,
+    "circuitWindowMinutes": 10,
+    "maxFastFailures": 8
+  },
+  "private": {
+    "enabled": false,
+    "mode": "warn"
+  },
+  "antiGore": {
+    "enabledByDefault": false,
+    "deleteDetected": true,
+    "warnUser": true,
+    "localHeuristics": true,
+    "redRatioBlockThreshold": 0.48,
+    "darkRedRatioBlockThreshold": 0.28,
+    "maxMediaMB": 12
+  }
+}

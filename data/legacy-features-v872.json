@@ -1,0 +1,13 @@
+{
+  "version": "8.9.0",
+  "mergedAt": "2026-07-14T18:07:38.930Z",
+  "changed": [],
+  "copiedLegacyStickers": 0,
+  "preserved": [
+    "data/state.json",
+    "data/*.db",
+    "sessions",
+    "config",
+    "contracts"
+  ]
+}

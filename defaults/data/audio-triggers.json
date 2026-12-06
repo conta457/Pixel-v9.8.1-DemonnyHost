@@ -1,0 +1,33 @@
+{
+  "denied": [
+    "denied"
+  ],
+  "error": [
+    "erro",
+    "deu erro"
+  ],
+  "group-close": [
+    "group close"
+  ],
+  "group-open": [
+    "group open"
+  ],
+  "menu": [],
+  "music": [
+    "music"
+  ],
+  "session": [
+    "session"
+  ],
+  "status": [
+    "status"
+  ],
+  "success": [
+    "sucesso",
+    "deu certo"
+  ],
+  "welcome": [
+    "bem vindo",
+    "boas vindas"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "aiko-md",
+  "version": "9.8.1",
+  "private": true,
+  "description": "Pixel — bot de WhatsApp com comandos, menus, mídia e segurança.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.20.0"
+  },
+  "scripts": {
+    "start": "node scripts/start-bot.cjs",
+    "pair": "node scripts/start-bot.cjs --pair",
+    "setup": "node scripts/first-run-setup.cjs",
+    "panel": "node panel/server.js",
+    "check": "node scripts/check-project.js",
+    "doctor": "node scripts/doctor.js",
+    "audit:commands": "node scripts/audit-commands.js",
+    "catalog:rebuild": "node scripts/rebuild-command-catalog.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/*.test.js",
+    "test:current": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/v980-first-run.test.js test/v970-list-host.test.js test/v960-community-security.test.js test/v951-pairing-code.test.js test/v950-play-antilink.test.js test/v941-sticker-service.test.js test/v940-owner-catalog.test.js test/v931-sticker-audio.test.js test/v930-update.test.js test/v930-panel.test.js test/contract-enforcement.test.js test/economy-v719.test.js test/interaction-media.test.js test/interaction-media-v719.test.js test/media-source-robust.test.js test/menu-web.test.js test/v8-owner-number.test.js test/v810-interactive-compat.test.js test/v810-menu-support.test.js test/v810-registration.test.js test/v820-performance-economy-terminal.test.js test/v830-economy-heavy-cache.test.js test/v840-stickers-fairness-performance.test.js test/v860-economy-index-mode.test.js",
+    "test:install": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/v8-regression.test.js test/v814-complete-menus-afk-style.test.js test/v820-performance-economy-terminal.test.js test/v830-economy-heavy-cache.test.js test/v840-stickers-fairness-performance.test.js test/v842-command-names.test.js test/v850-anti-lag.test.js test/v860-economy-index-mode.test.js test/v870-critical-database.test.js test/v872-legacy-ffmpeg.test.js test/v873-ui-safe-updates.test.js test/v874-music-downloader.test.js test/v875-node-downloader.test.js test/v878-unified-blackout-x64.test.js test/v880-full-yuta-play.test.js",
+    "db:migrate": "node --disable-warning=ExperimentalWarning scripts/db-migrate.js",
+    "db:check": "node --disable-warning=ExperimentalWarning scripts/db-check.js",
+    "db:backup": "node --disable-warning=ExperimentalWarning scripts/db-backup.js",
+    "preflight": "node scripts/preflight-update.cjs",
+    "rollback": "node scripts/rollback-update.cjs",
+    "ytdlp:status": "node --input-type=module -e \"import('./src/lib/downloader.js').then(async m=>console.log(m.runtimeMediaInfo()))\"",
+    "ytdlp:install": "node scripts/install-ytdlp-x64.mjs",
+    "tts:microsoft": "node scripts/generate-microsoft-tts.mjs"
+  },
+  "dependencies": {
+    "@cacheable/node-cache": "^1.7.6",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@hapi/boom": "^10.0.1",
+    "@itsliaaa/baileys": "0.5.6",
+    "node-sqlite3-wasm": "0.8.59",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "author": "Drux e Lucas",
+  "contributors": [
+    "Drux",
+    "Lucas"
+  ]
+}

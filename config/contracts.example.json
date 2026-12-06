@@ -1,0 +1,57 @@
+{
+  "defaultPlan": "mensal",
+  "plans": {
+    "teste": {
+      "label": "Teste grátis",
+      "days": 1,
+      "free": true
+    },
+    "7dias": {
+      "label": "7 dias",
+      "days": 7
+    },
+    "mensal": {
+      "label": "30 dias",
+      "days": 30
+    },
+    "bimestral": {
+      "label": "2 meses",
+      "days": 60
+    },
+    "trimestral": {
+      "label": "3 meses",
+      "days": 90
+    },
+    "semestral": {
+      "label": "6 meses",
+      "days": 180
+    },
+    "anual": {
+      "label": "1 ano",
+      "days": 365
+    },
+    "vitalicio": {
+      "label": "Vitalício",
+      "days": null
+    }
+  },
+  "expiredNoticeEveryMinutes": 1,
+  "ownerCommandsAllowedWhenExpired": [
+    "contrato",
+    "grupoalugado",
+    "grupovitalicio",
+    "statuscontrato",
+    "removercontrato",
+    "nuke",
+    "unnuke",
+    "nukestatus",
+    "deslag",
+    "otimizar",
+    "destravar",
+    "turbo",
+    "lagoff",
+    "limparcache",
+    "sistemastatus"
+  ],
+  "preserveLegacyFields": true
+}

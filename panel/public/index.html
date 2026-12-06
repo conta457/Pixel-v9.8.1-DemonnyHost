@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pixel v9.8.1 • Painel</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/theme.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span>💜</span><div><b>Pixel</b><small>Central de controle • v9.8.1</small></div></div>
+    <nav>
+      <button class="nav active" data-tab="dashboard">Visão geral</button>
+      <button class="nav" data-tab="messages">Mensagens</button>
+      <button class="nav" data-tab="groups">Grupos</button>
+      <button class="nav" data-tab="commands">Comandos</button>
+      <button class="nav" data-tab="vips">VIPs</button>
+      <button class="nav" data-tab="settings">Configurações</button>
+      <button class="nav" data-tab="system">Sistema</button>
+    </nav>
+    <div id="connectionBadge" class="badge offline">Carregando…</div>
+  </aside>
+
+  <main>
+    <header><div><h1 id="pageTitle">Visão geral</h1><p id="pageSubtitle">Estado do Pixel e do servidor</p></div><button class="ghost" id="refreshAll">Atualizar</button></header>
+
+    <section id="dashboard" class="tab active">
+      <div class="cards four">
+        <article class="card stat"><span>Status</span><strong id="statStatus">—</strong><small id="statManager">—</small></article>
+        <article class="card stat"><span>WhatsApp</span><strong id="statWhatsapp">—</strong><small id="statUser">—</small></article>
+        <article class="card stat"><span>Comandos</span><strong id="statCommands">—</strong><small>Pixel</small></article>
+        <article class="card stat"><span>Memória</span><strong id="statMemory">—</strong><small id="statLoad">—</small></article>
+      </div>
+      <div class="grid two">
+        <article class="card"><div class="card-head"><h2>Controle do bot</h2></div><div class="actions"><button data-bot="start">Iniciar</button><button data-bot="restart">Reiniciar</button><button class="danger" data-bot="stop">Parar</button></div><pre id="botOutput" class="compact"></pre></article>
+        <article class="card"><div class="card-head"><h2>Informações</h2></div><dl id="systemSummary"></dl><div id="passwordWarning" class="warning hidden">Defina uma senha forte em <code>config/panel.json</code>.</div></article>
+      </div>
+      <article class="card"><div class="card-head"><h2>Logs recentes</h2><button class="ghost" id="refreshLogs">Atualizar logs</button></div><pre id="logs" class="logs">Carregando…</pre></article>
+    </section>
+
+    <section id="messages" class="tab">
+      <div class="messages-layout">
+        <article class="card chats"><div class="card-head"><h2>Conversas</h2><select id="messageFilter"><option value="all">Todas</option><option value="group">Grupos</option><option value="private">Privadas</option></select></div><input id="chatSearch" placeholder="Buscar conversa"><div id="chatList" class="chat-list"></div></article>
+        <article class="card conversation"><div class="card-head"><div><h2 id="chatTitle">Selecione uma conversa</h2><small id="chatJid"></small></div><button class="ghost" id="reloadMessages">Atualizar</button></div><div id="chatBody" class="chat-body"></div>
+          <div class="composer"><textarea id="messageText" placeholder="Digite uma mensagem"></textarea><div class="composer-row"><input id="manualJid" placeholder="Número com DDI ou JID do grupo"><button id="sendText">Enviar texto</button></div><div class="composer-row"><input id="mediaFile" type="file"><select id="mediaType"><option value="image">Imagem</option><option value="video">Vídeo</option><option value="audio">Áudio</option><option value="document">Documento</option><option value="sticker">Figurinha</option></select><button id="sendMedia">Enviar mídia</button></div></div>
+        </article>
+      </div>
+      <article class="card"><div class="card-head"><h2>Enviar enquete</h2></div><div class="form-grid"><input id="pollJid" placeholder="Destino"><input id="pollName" placeholder="Pergunta"><input id="pollValues" placeholder="Opções separadas por |"><button id="sendPoll">Enviar enquete</button></div></article>
+    </section>
+
+    <section id="groups" class="tab">
+      <div class="grid two group-panel">
+        <article class="card"><div class="card-head"><h2>Grupos</h2><button class="ghost" id="loadGroups">Atualizar</button></div><input id="groupSearch" placeholder="Buscar grupo"><div id="groupList" class="list"></div></article>
+        <article class="card"><div class="card-head"><div><h2 id="groupTitle">Selecione um grupo</h2><small id="groupId"></small></div></div><div class="actions"><button data-group-action="open">Abrir</button><button data-group-action="close">Fechar</button><button data-group-action="get_link">Copiar link</button><button class="danger" data-group-action="revoke_link">Revogar link</button></div><div class="form-stack"><label>Nome do grupo<input id="groupSubject"></label><button data-group-action="subject">Alterar nome</button><label>Descrição<textarea id="groupDescription"></textarea></label><button data-group-action="description">Alterar descrição</button><label>Participante<input id="groupParticipant" placeholder="Número com DDI"></label><div class="actions"><button data-group-action="add">Adicionar</button><button data-group-action="promote">Promover</button><button data-group-action="demote">Rebaixar</button><button class="danger" data-group-action="remove">Remover</button></div></div><pre id="groupOutput" class="compact"></pre></article>
+      </div>
+    </section>
+
+    <section id="commands" class="tab">
+      <article class="card"><div class="card-head"><h2>Todos os comandos</h2><div><input id="commandSearch" placeholder="Buscar"><button class="ghost" id="loadCommands">Atualizar</button></div></div><div id="commandList" class="command-list"></div></article>
+    </section>
+
+    <section id="vips" class="tab">
+      <div class="grid two"><article class="card"><h2>Adicionar ou renovar VIP</h2><div class="form-stack"><input id="vipPhone" placeholder="Número com DDI"><input id="vipName" placeholder="Nome opcional"><input id="vipDays" type="number" value="30" min="1"><label class="check"><input id="vipLifetime" type="checkbox"> VIP vitalício</label><button id="addVip">Salvar VIP</button></div></article><article class="card"><div class="card-head"><h2>VIPs ativos</h2><button class="ghost" id="loadVips">Atualizar</button></div><div id="vipList" class="list"></div></article></div>
+    </section>
+
+    <section id="settings" class="tab">
+      <article class="card"><div class="card-head"><h2>Configuração principal</h2></div><div class="form-grid settings-grid"><label>Nome<input id="cfgName"></label><label>Prefixo<input id="cfgPrefix" maxlength="4"></label><label>Limite de mídia (MB)<input id="cfgMedia" type="number"></label><label>Mensagens grátis no PV<input id="cfgPrivate" type="number"></label><label class="check"><input id="cfgRead" type="checkbox"> Marcar mensagens como lidas</label><label class="check"><input id="cfgCalls" type="checkbox"> Recusar chamadas</label><label class="wide">Boas-vindas<textarea id="cfgWelcome"></textarea></label><label class="wide">Despedida<textarea id="cfgGoodbye"></textarea></label><button id="saveConfig">Salvar configuração</button><button id="saveRestart">Salvar e reiniciar</button></div></article>
+      <div class="grid two"><article class="card"><h2>QR do Pixel</h2><img class="qr" src="/api/qr/full" alt="QR completo"><p class="muted">A imagem aparece somente quando há um QR pendente.</p></article><article class="card"><h2>QR alternativo</h2><img class="qr" src="/api/qr/minimal" alt="QR alternativo"></article></div>
+    </section>
+
+    <section id="system" class="tab">
+      <div class="grid two"><article class="card"><h2>Terminal do servidor</h2><p class="warning">Comandos executados aqui têm o mesmo acesso do usuário que iniciou o painel.</p><div class="composer-row"><input id="terminalCommand" placeholder="Ex.: df -h"><button id="runTerminal">Executar</button></div><pre id="terminalOutput" class="logs"></pre></article><article class="card"><h2>Backup e atualização</h2><button id="downloadBackup">Baixar instância completa</button><hr><p class="muted">Para atualizar, pare o bot e substitua somente o código, preservando <code>config/</code>, <code>data/</code> e <code>sessions/</code>. A instalação automática de ZIP está desativada para evitar perda de dados.</p></article></div>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

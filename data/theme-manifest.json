@@ -1,0 +1,12 @@
+{
+  "bot": "Aiko-MD",
+  "version": "9.8.1",
+  "authors": [
+    "Drux",
+    "Lucas"
+  ],
+  "menu": "assets/menu.jpg",
+  "menuClean": true,
+  "containsBaseIndividualText": false,
+  "decoration": "╭━━━〔 💜 AIKO-MD 💜 〕━━━╮"
+}

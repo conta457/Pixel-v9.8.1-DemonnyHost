@@ -1,0 +1,7 @@
+{
+  "name": "aiko-yuta-play-vendor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dependências isoladas do sistema de play migrado do YutaBot.",
+  "type": "commonjs"
+}

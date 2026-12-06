@@ -1,0 +1,47 @@
+{
+  "maxMediaMB": 48,
+  "stickers": {
+    "width": 512,
+    "height": 512,
+    "fit": "cover",
+    "freeFps": 24,
+    "vipFps": 60,
+    "maxDurationSeconds": 3,
+    "maxBytes": 1850000,
+    "cacheMaxMB": 64,
+    "cacheTtlMinutes": 30
+  },
+  "effects": {
+    "cacheMaxMB": 40,
+    "cacheTtlMinutes": 20
+  },
+  "downloader": {
+    "ytDlpCommand": "",
+    "maxDurationSeconds": 900,
+    "maxHeight": 1080,
+    "maxFps": 60,
+    "audioQuality": "192K",
+    "cookiesFile": "data/cookies.txt",
+    "youtubeCookiesFile": "data/youtube-cookies.txt",
+    "useBrowserCookies": false,
+    "browserCookies": "",
+    "userAgent": "Mozilla/5.0",
+    "autoDownload": true,
+    "autoUpdate": false,
+    "autoUpdateDays": 30,
+    "useYutaPlay": true,
+    "yutaAudioQuality": 128,
+    "yutaVideoQuality": 360
+  },
+  "progress": {
+    "enabled": false,
+    "editSameMessage": false
+  },
+  "cooldowns": {
+    "imageStickerSeconds": 5,
+    "videoStickerSeconds": 30,
+    "audioEffectSeconds": 20,
+    "videoEffectSeconds": 30,
+    "videoConversionSeconds": 15
+  }
+}

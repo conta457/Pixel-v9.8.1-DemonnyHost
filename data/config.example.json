@@ -1,0 +1,45 @@
+{
+  "name": "Aiko V3",
+  "prefix": "!",
+  "owners": [
+    "5599999999999"
+  ],
+  "timezone": "America/Recife",
+  "sessionDir": "sessions",
+  "pairingNumber": "",
+  "fallback": {
+    "enabled": true,
+    "name": "Aiko Minimal",
+    "prefix": "!",
+    "sessionDir": "sessions-minimal",
+    "pairingNumber": "",
+    "notifyOwners": true
+  },
+  "autoRead": true,
+  "rejectCalls": true,
+  "maxMediaMB": 48,
+  "welcome": "🌸 Bem-vindo(a), @user, ao grupo *{group}*!",
+  "goodbye": "Até mais, @user. 🌸",
+  "downloader": {
+    "ytDlpCommand": ".venv-ytdlp/bin/yt-dlp",
+    "maxDurationSeconds": 900,
+    "youtubeCookiesFile": "data/youtube-cookies.txt",
+    "useBrowserCookies": false,
+    "browserCookies": "",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0",
+    "autoUpdateDays": 3,
+    "maxHeight": 1080,
+    "maxFps": 60,
+    "audioQuality": "192K",
+    "cookiesFile": "data/cookies.txt",
+    "autoDownload": true,
+    "autoUpdate": true
+  },
+  "classicReactions": {
+    "enabled": true,
+    "stickers": true,
+    "audios": true,
+    "cooldownMs": 4000
+  },
+  "aiAutoResponse": true
+}

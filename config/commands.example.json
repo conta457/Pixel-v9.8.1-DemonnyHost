@@ -1,0 +1,17 @@
+{
+  "hotReload": false,
+  "scanDirectories": [
+    "src/commands",
+    "src/cogs",
+    "plugins"
+  ],
+  "cacheMenus": true,
+  "menuCacheTtlSeconds": 900,
+  "ownerUpload": true,
+  "disabled": [],
+  "loadingHints": false,
+  "interactiveMenus": true,
+  "hotReloadIntervalMs": 30000,
+  "requireRegistration": true,
+  "runtimeMode": "normal"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Pixel",
+  "version": "9.8.1",
+  "prefix": "?",
+  "owners": [
+    "558120117088"
+  ],
+  "creator": {
+    "name": "Vinício",
+    "number": "558120117088"
+  },
+  "timezone": "America/Recife",
+  "sessionDir": "sessions",
+  "pairingNumber": "",
+  "autoRead": true,
+  "rejectCalls": true,
+  "maxMediaMB": 48,
+  "privateFreeMessages": 20,
+  "fallback": {
+    "enabled": false,
+    "name": "Desativado",
+    "prefix": "?",
+    "sessionDir": "sessions-disabled",
+    "pairingNumber": "",
+    "notifyOwners": false,
+    "takeoverGraceMs": 15000,
+    "updateMode": "disabled"
+  },
+  "welcome": "💜 Bem-vindo(a), @user, ao grupo *{group}*!",
+  "goodbye": "Até mais, @user. 🔮",
+  "authors": [
+    "Drux",
+    "Lucas"
+  ],
+  "theme": {
+    "name": "violeta cristalino",
+    "emoji": "💜"
+  }
+}

@@ -1,0 +1,77 @@
+/* Aiko-MD v9.8.1 — visual violeta cristalino */
+:root {
+  --bg: #0c0a18;
+  --panel: #141125;
+  --panel2: #1d1735;
+  --line: #433762;
+  --text: #f7f3ff;
+  --muted: #b6a8d0;
+  --accent: #8b5cf6;
+  --accent2: #bd9cff;
+  --danger: #e45483;
+  --ok: #55daa3;
+}
+body {
+  background:
+    radial-gradient(circle at 82% 3%, #57309565 0%, transparent 38%),
+    radial-gradient(circle at 4% 95%, #262768 0%, transparent 42%),
+    var(--bg);
+}
+.sidebar {
+  background: linear-gradient(165deg, #1c1631, #0d0b1b 75%);
+  box-shadow: 10px 0 40px #03020b38;
+}
+.brand > span {
+  display: grid;
+  place-items: center;
+  min-width: 52px;
+  height: 52px;
+  background: linear-gradient(145deg, #492d82, #211b3d);
+  border: 1px solid #6c50a0;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #8657e33c;
+}
+.nav { border-radius: 10px; }
+.nav:hover, .nav.active {
+  background: linear-gradient(90deg, #6d42c347, #6d42c313);
+  border-left-color: var(--accent2);
+}
+.card {
+  border-radius: 17px;
+  background: linear-gradient(160deg, #211b38eb, #151326f5);
+  box-shadow: 0 16px 44px #06031545;
+}
+.card.stat { border-top: 2px solid #9870ee; }
+button {
+  background: linear-gradient(145deg, #9463f6, #7045c2);
+  border-color: #9c75f0;
+  border-radius: 10px;
+  transition: filter .15s ease, transform .15s ease;
+}
+button:not(:disabled):active { transform: translateY(1px); }
+.ghost { background: #2a2342; border-color: #594878; }
+.danger { background: #83305c; border-color: #bf5982; }
+input, textarea, select {
+  background: #100d20;
+  border-color: #4a3b6b;
+  border-radius: 10px;
+}
+input:focus, textarea:focus, select:focus {
+  box-shadow: 0 0 0 3px #a978ff29;
+}
+.badge, .chat-item, .list-item, .command-item { border-radius: 10px; }
+.chat-item, .list-item, .command-item { background: #171329; border-color: #41345e; }
+.chat-item:hover, .chat-item.active, .list-item:hover, .list-item.active {
+  background: #2a1d49;
+  border-color: #a87afa;
+}
+.chat-body { background: #0f0c1e; border-color: #41345e; border-radius: 10px; }
+.msg { background: #27203d; border-color: #4b3a70; border-radius: 12px 12px 12px 3px; }
+.msg.out { background: #563586; border-color: #8b60d3; border-radius: 12px 12px 3px 12px; }
+.logs { background: #0d0b1a; border-color: #41345e; border-radius: 10px; }
+.warning { background: #33213e; color: #ffe6f4; border-left-color: #b275f6; border-radius: 8px; }
+.toast { background: #22193b; border-color: #956ef0; border-radius: 12px; }
+code { background: #0c0a18; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  button { transition: none; }
+}
